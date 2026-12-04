@@ -1,0 +1,931 @@
+{
+  "name": "warehouse_aisle_inspection",
+  "drone_model_code": 77,
+  "payload_model_code": 66,
+  "waypoints": [
+    {
+      "index": 0,
+      "latitude": 53.106500198539315,
+      "longitude": 8.852000273580517,
+      "height_m": 2.23,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 1,
+      "latitude": 53.10650674480373,
+      "longitude": 8.852000844456049,
+      "height_m": 2.2,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 2,
+      "latitude": 53.106508984153194,
+      "longitude": 8.851998248325248,
+      "height_m": 2.23,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 3,
+      "latitude": 53.106512738730814,
+      "longitude": 8.85200011477743,
+      "height_m": 2.17,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 4,
+      "latitude": 53.10654485966358,
+      "longitude": 8.851999388649114,
+      "height_m": 2.23,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 5,
+      "latitude": 53.106546707237364,
+      "longitude": 8.85200109761977,
+      "height_m": 2.13,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 6,
+      "latitude": 53.106553806206804,
+      "longitude": 8.851999683848117,
+      "height_m": 2.24,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 7,
+      "latitude": 53.1065631201054,
+      "longitude": 8.852001922810029,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 8,
+      "latitude": 53.106568693533994,
+      "longitude": 8.851999269380096,
+      "height_m": 2.19,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 9,
+      "latitude": 53.10659710470585,
+      "longitude": 8.85200078238455,
+      "height_m": 2.25,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 10,
+      "latitude": 53.10660974965001,
+      "longitude": 8.851998691739098,
+      "height_m": 2.17,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 11,
+      "latitude": 53.106620264822354,
+      "longitude": 8.852001342185403,
+      "height_m": 2.23,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 12,
+      "latitude": 53.106625325040326,
+      "longitude": 8.85199848908902,
+      "height_m": 2.24,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 13,
+      "latitude": 53.10663674085132,
+      "longitude": 8.852000712281527,
+      "height_m": 2.15,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 14,
+      "latitude": 53.10664719422668,
+      "longitude": 8.8519988546657,
+      "height_m": 2.25,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 15,
+      "latitude": 53.10668908387764,
+      "longitude": 8.85200059739481,
+      "height_m": 2.18,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 16,
+      "latitude": 53.10669740938188,
+      "longitude": 8.851998485080566,
+      "height_m": 2.15,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 17,
+      "latitude": 53.10671249658179,
+      "longitude": 8.852001166470712,
+      "height_m": 2.17,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 18,
+      "latitude": 53.10671865218766,
+      "longitude": 8.851999161781126,
+      "height_m": 2.24,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 19,
+      "latitude": 53.10672720257389,
+      "longitude": 8.852000754443875,
+      "height_m": 2.19,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 20,
+      "latitude": 53.10672911117897,
+      "longitude": 8.851998449180421,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 21,
+      "latitude": 53.10674863982221,
+      "longitude": 8.852001438106118,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 22,
+      "latitude": 53.10675243524734,
+      "longitude": 8.851999081085403,
+      "height_m": 2.19,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 23,
+      "latitude": 53.10676543363079,
+      "longitude": 8.852001313779855,
+      "height_m": 2.2,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 24,
+      "latitude": 53.10676634680474,
+      "longitude": 8.851998932706985,
+      "height_m": 2.2,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 25,
+      "latitude": 53.10677614303906,
+      "longitude": 8.851998763986227,
+      "height_m": 2.25,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 26,
+      "latitude": 53.10677752194897,
+      "longitude": 8.85200057025003,
+      "height_m": 2.17,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 27,
+      "latitude": 53.10678164614604,
+      "longitude": 8.851998679483454,
+      "height_m": 2.18,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 28,
+      "latitude": 53.106792545819566,
+      "longitude": 8.852002616118531,
+      "height_m": 2.19,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 29,
+      "latitude": 53.10679833898964,
+      "longitude": 8.85199808581021,
+      "height_m": 2.25,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 30,
+      "latitude": 53.106800840020625,
+      "longitude": 8.852000240356203,
+      "height_m": 2.2,
+      "speed_mps": 1.2,
+      "heading_deg": 0.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 31,
+      "latitude": 53.10681514401485,
+      "longitude": 8.852000372083722,
+      "height_m": 2.19,
+      "speed_mps": 1.2,
+      "heading_deg": 90.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 32,
+      "latitude": 53.10681281106962,
+      "longitude": 8.852005268305566,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 90.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 33,
+      "latitude": 53.10681571348275,
+      "longitude": 8.852007834597122,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 90.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 34,
+      "latitude": 53.10681356757544,
+      "longitude": 8.852011653218538,
+      "height_m": 2.17,
+      "speed_mps": 1.2,
+      "heading_deg": 90.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 35,
+      "latitude": 53.1068152868866,
+      "longitude": 8.852023287808537,
+      "height_m": 2.2,
+      "speed_mps": 1.2,
+      "heading_deg": 90.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 36,
+      "latitude": 53.10681388601355,
+      "longitude": 8.852023937046502,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 90.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 37,
+      "latitude": 53.10681525227346,
+      "longitude": 8.852035586234663,
+      "height_m": 2.2,
+      "speed_mps": 1.2,
+      "heading_deg": 90.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 38,
+      "latitude": 53.106813564987924,
+      "longitude": 8.852041717164528,
+      "height_m": 2.17,
+      "speed_mps": 1.2,
+      "heading_deg": 90.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 39,
+      "latitude": 53.10681502756701,
+      "longitude": 8.85204383443141,
+      "height_m": 2.19,
+      "speed_mps": 1.2,
+      "heading_deg": 90.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 40,
+      "latitude": 53.10681311843677,
+      "longitude": 8.852044905944664,
+      "height_m": 2.12,
+      "speed_mps": 1.2,
+      "heading_deg": 90.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 41,
+      "latitude": 53.10681476607939,
+      "longitude": 8.852059193290586,
+      "height_m": 2.15,
+      "speed_mps": 1.2,
+      "heading_deg": 90.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 42,
+      "latitude": 53.106811405629884,
+      "longitude": 8.852061118204258,
+      "height_m": 2.2,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 43,
+      "latitude": 53.10680475252723,
+      "longitude": 8.852058013859867,
+      "height_m": 2.18,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 44,
+      "latitude": 53.10680253189075,
+      "longitude": 8.852059810801272,
+      "height_m": 2.26,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 45,
+      "latitude": 53.10679793689805,
+      "longitude": 8.852058760269081,
+      "height_m": 2.16,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 46,
+      "latitude": 53.10677712070769,
+      "longitude": 8.852061055281794,
+      "height_m": 2.22,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 47,
+      "latitude": 53.106764375305424,
+      "longitude": 8.852058880958273,
+      "height_m": 2.18,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 48,
+      "latitude": 53.10675987196836,
+      "longitude": 8.852060059449066,
+      "height_m": 2.26,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 49,
+      "latitude": 53.10675927421957,
+      "longitude": 8.85206211477535,
+      "height_m": 2.19,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 50,
+      "latitude": 53.10674884685589,
+      "longitude": 8.852058540636785,
+      "height_m": 2.2,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 51,
+      "latitude": 53.10674326171042,
+      "longitude": 8.85206093717877,
+      "height_m": 2.25,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 52,
+      "latitude": 53.10673689920024,
+      "longitude": 8.852057926666529,
+      "height_m": 2.17,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 53,
+      "latitude": 53.10672192864655,
+      "longitude": 8.852058537401728,
+      "height_m": 2.24,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 54,
+      "latitude": 53.10672002637819,
+      "longitude": 8.852061766218181,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 55,
+      "latitude": 53.10671623213661,
+      "longitude": 8.852058869827566,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 56,
+      "latitude": 53.106714848642824,
+      "longitude": 8.852061503755792,
+      "height_m": 2.11,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 57,
+      "latitude": 53.1067124388476,
+      "longitude": 8.852062462763488,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 58,
+      "latitude": 53.10670924984996,
+      "longitude": 8.852058802687784,
+      "height_m": 2.09,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 59,
+      "latitude": 53.1067045872451,
+      "longitude": 8.85206140659761,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 60,
+      "latitude": 53.10670146000834,
+      "longitude": 8.852058968523366,
+      "height_m": 2.17,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 61,
+      "latitude": 53.10669788580181,
+      "longitude": 8.852060552449299,
+      "height_m": 2.24,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 62,
+      "latitude": 53.106689475871235,
+      "longitude": 8.852058620135162,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 63,
+      "latitude": 53.106675882162946,
+      "longitude": 8.85206076377615,
+      "height_m": 2.16,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 64,
+      "latitude": 53.10666582565363,
+      "longitude": 8.852059206713657,
+      "height_m": 2.19,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 65,
+      "latitude": 53.106659422971795,
+      "longitude": 8.852061733825979,
+      "height_m": 2.22,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 66,
+      "latitude": 53.106652083148525,
+      "longitude": 8.852058855798356,
+      "height_m": 2.19,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 67,
+      "latitude": 53.10664591077995,
+      "longitude": 8.852060285622985,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 68,
+      "latitude": 53.10664431449489,
+      "longitude": 8.85205828822062,
+      "height_m": 2.15,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 69,
+      "latitude": 53.10664061994097,
+      "longitude": 8.852060687212612,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 70,
+      "latitude": 53.10663646689836,
+      "longitude": 8.852058857576743,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 71,
+      "latitude": 53.10662092409254,
+      "longitude": 8.852061175673697,
+      "height_m": 2.25,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 72,
+      "latitude": 53.106617808341646,
+      "longitude": 8.852057550149071,
+      "height_m": 2.24,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 73,
+      "latitude": 53.10661343498885,
+      "longitude": 8.852060013017587,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 74,
+      "latitude": 53.10660729393517,
+      "longitude": 8.852058277324883,
+      "height_m": 2.2,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 75,
+      "latitude": 53.106603997153265,
+      "longitude": 8.852061405387863,
+      "height_m": 2.2,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 76,
+      "latitude": 53.10660080525805,
+      "longitude": 8.852058477412967,
+      "height_m": 2.18,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 77,
+      "latitude": 53.10659969603878,
+      "longitude": 8.852060630101981,
+      "height_m": 2.19,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 78,
+      "latitude": 53.1065926630261,
+      "longitude": 8.852058909230172,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 79,
+      "latitude": 53.106583908092944,
+      "longitude": 8.85206140984229,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 80,
+      "latitude": 53.10656167959617,
+      "longitude": 8.852058796639188,
+      "height_m": 2.22,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 81,
+      "latitude": 53.10655300212207,
+      "longitude": 8.852061489150651,
+      "height_m": 2.14,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 82,
+      "latitude": 53.10654963169306,
+      "longitude": 8.852058443135304,
+      "height_m": 2.13,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 83,
+      "latitude": 53.10654037947221,
+      "longitude": 8.852061211349811,
+      "height_m": 2.24,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 84,
+      "latitude": 53.106529170684084,
+      "longitude": 8.852058762291787,
+      "height_m": 2.2,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 85,
+      "latitude": 53.106522875409475,
+      "longitude": 8.852060891801619,
+      "height_m": 2.22,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 86,
+      "latitude": 53.10651908787123,
+      "longitude": 8.85205779738029,
+      "height_m": 2.17,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 87,
+      "latitude": 53.10651006474351,
+      "longitude": 8.852061305603879,
+      "height_m": 2.18,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 88,
+      "latitude": 53.10650798654923,
+      "longitude": 8.85205800212882,
+      "height_m": 2.17,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 89,
+      "latitude": 53.10650368474231,
+      "longitude": 8.852060385067942,
+      "height_m": 2.22,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 90,
+      "latitude": 53.10650160880833,
+      "longitude": 8.85205843455742,
+      "height_m": 2.17,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    },
+    {
+      "index": 91,
+      "latitude": 53.106499891607264,
+      "longitude": 8.85206117967534,
+      "height_m": 2.21,
+      "speed_mps": 1.2,
+      "heading_deg": 180.0,
+      "gimbal_pitch_deg": -15.0,
+      "trigger_photo": true
+    }
+  ],
+  "metadata": {
+    "raw_frame_count": 350,
+    "rdp_epsilon_m": 0.12
+  }
+}

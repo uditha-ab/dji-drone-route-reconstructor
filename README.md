@@ -1,4 +1,4 @@
-# Drone Route Reconstructor
+# DJI Drone Route Reconstructor
 
 A vendor-neutral Python pipeline for extracting drone flight telemetry, simplifying noisy trajectories in local metric coordinates via **3D Ramer–Douglas–Peucker (RDP)**, and reconstructing the path in a viewable 3D html file and also in exported as a vendor neutral JSON file.
 
@@ -36,7 +36,7 @@ Can include DJIFlightLog.txt in this folder but to decript v13 and above DJI fli
 ## Repository Structure
 
 ```text
-drone-route-reconstructor/
+dji-drone-route-reconstructor/
 ├── README.md
 ├── requirements.txt
 └── src/

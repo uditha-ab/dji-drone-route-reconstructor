@@ -39,7 +39,6 @@ Can include DJIFlightLog.txt in this folder but to decript v13 and above DJI fli
 drone-route-reconstructor/
 ├── README.md
 ├── requirements.txt
-├── .env.example
 └── src/
     ├── __init__.py          
     ├── models.py            
